@@ -60,3 +60,7 @@ and working toward building a reverb.
 
 SignalNotes is currently a work in progress. Features and improvements are
 being developed as I continue learning JUCE and C++.
+
+## installation
+
+To be planned
